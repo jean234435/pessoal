@@ -1,0 +1,6 @@
+progama
+const obj = {
+  nome: "jean",
+  idade: 13,
+  };
+console.log(obj.nome)
